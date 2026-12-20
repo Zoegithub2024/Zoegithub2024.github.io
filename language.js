@@ -29,3 +29,28 @@ toggle.addEventListener('click', () => {
   history.replaceState(null, '', here);
   showLanguage(chinese);
 });
+
+const menu = document.getElementById('menu');
+const nav = document.getElementById('nav');
+root.classList.add('has-menu');
+menu.hidden = false;
+menu.addEventListener('click', () => {
+  menu.setAttribute('aria-expanded', String(nav.classList.toggle('open')));
+});
+
+// Old homepage section links now lead to their own pages.
+const moved = {
+  research: 'research/index.html', portfolio: 'research/index.html#portfolio',
+  'masters-research': 'research/index.html#masters-research',
+  'phd-confirmation': 'research/index.html#phd-confirmation',
+  'waikato-presentation': 'research/index.html#waikato-presentation',
+  teaching: 'teaching/index.html', philosophy: 'teaching/index.html#philosophy',
+  experience: 'experience/index.html', cv: 'cv/index.html',
+  contact: 'contact/index.html', blog: 'blog/index.html'
+};
+const section = location.hash.slice(1);
+if (document.body.dataset.page === 'home' && Object.hasOwn(moved, section)) {
+  const next = new URL(moved[section], location.href);
+  if (root.lang !== 'en') next.searchParams.set('lang', 'zh');
+  location.replace(next);
+}
