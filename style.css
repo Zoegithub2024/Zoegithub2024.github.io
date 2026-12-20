@@ -60,3 +60,10 @@ h2{font-size:clamp(2rem,4.4vw,3.35rem);letter-spacing:-.03em}h3{font-size:1.48re
 [data-language=zh-Hans] .place { font-style: normal; }
 .hero figure { max-width: 300px; justify-self: end; }
 @media (max-width: 760px) { .hero figure { justify-self: start; } .hero img { width: min(100%, 250px); aspect-ratio: 4 / 4.7; } }
+.back + .back { margin-inline-start: 1.2rem; }
+.posts { list-style: none; margin: 0 0 clamp(40px, 7vw, 90px); padding: 0; }
+.posts li { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: .3rem 2rem; padding: 1.7rem 0; border-top: 1px solid var(--rule); }
+.posts time { color: var(--accent); font-size: .95rem; font-weight: 650; padding-top: .35rem; }
+.posts h2 { font-size: clamp(1.45rem, 2.6vw, 1.95rem); letter-spacing: -.015em; line-height: 1.25; }
+.posts p { color: var(--text); max-width: 60ch; margin: .5rem 0 0; }
+@media (max-width: 760px) { .posts li { grid-template-columns: 1fr; } }
