@@ -1,449 +1,180 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-language="en" data-title-zh="关莹 | 教学、研究与阅读">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ying Guan | Teacher Education, ECE &amp; Bilingual Literacy</title>
-<meta name="description" content="Ying Guan: teacher education, ECE practicum guidance, assessment and multilingual learner support. Full-time PhD candidate at the University of Canterbury.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ying Guan is a Lecturer at New Zealand Tertiary College and a PhD candidate in Education at the University of Canterbury. Explore teaching, research and bilingual reading notes.">
+<title>Ying Guan | Teaching, Research &amp; Reading</title>
 <link rel="stylesheet" href="style.css">
+<script defer src="language.js"></script>
 </head>
 <body>
-
-<header class="site-header">
-  <div class="container header-inner">
-    <span class="site-title"><span class="site-logo">YG</span>YING GUAN <span class="site-title-cn">关莹</span><button class="lang-toggle" id="langToggle" type="button">中文</button></span>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav">
-      <span></span><span></span><span></span>
-    </button>
-    <nav id="siteNav">
-      <a href="#home"><span class="lang-en">Home</span><span class="lang-zh">首页</span></a>
-      <a href="#about"><span class="lang-en">About</span><span class="lang-zh">关于我</span></a>
-      <a href="#philosophy"><span class="lang-en">Philosophy</span><span class="lang-zh">教学理念</span></a>
-      <a href="#experience"><span class="lang-en">Experience</span><span class="lang-zh">工作经历</span></a>
-      <a href="#portfolio"><span class="lang-en">Portfolio</span><span class="lang-zh">作品集</span></a>
-      <a href="#cv"><span class="lang-en">CV</span><span class="lang-zh">简历</span></a>
-      <a href="#blog"><span class="lang-en">Updates</span><span class="lang-zh">学术动态</span></a>
-      <a href="#contact"><span class="lang-en">Contact</span><span class="lang-zh">联系方式</span></a>
-    </nav>
-  </div>
-</header>
-
-<nav class="side-nav" aria-label="Section navigation">
-  <a href="#home"><span class="side-dot"></span><span class="side-label"><span class="lang-en">Home</span><span class="lang-zh">首页</span></span></a>
-  <a href="#about"><span class="side-dot"></span><span class="side-label"><span class="lang-en">About</span><span class="lang-zh">关于我</span></span></a>
-  <a href="#philosophy"><span class="side-dot"></span><span class="side-label"><span class="lang-en">Philosophy</span><span class="lang-zh">教学理念</span></span></a>
-  <a href="#experience"><span class="side-dot"></span><span class="side-label"><span class="lang-en">Experience</span><span class="lang-zh">工作经历</span></span></a>
-  <a href="#portfolio"><span class="side-dot"></span><span class="side-label"><span class="lang-en">Portfolio</span><span class="lang-zh">作品集</span></span></a>
-  <a href="#cv"><span class="side-dot"></span><span class="side-label"><span class="lang-en">CV</span><span class="lang-zh">简历</span></span></a>
-  <a href="#hobbies"><span class="side-dot"></span><span class="side-label"><span class="lang-en">Hobbies</span><span class="lang-zh">爱好</span></span></a>
-  <a href="#community"><span class="side-dot"></span><span class="side-label"><span class="lang-en">Community</span><span class="lang-zh">社区与分享</span></span></a>
-  <a href="#blog"><span class="side-dot"></span><span class="side-label"><span class="lang-en">Updates</span><span class="lang-zh">学术动态</span></span></a>
-  <a href="#contact"><span class="side-dot"></span><span class="side-label"><span class="lang-en">Contact</span><span class="lang-zh">联系方式</span></span></a>
-</nav>
-
-<main>
-<section id="home" class="hero">
-  <div class="container">
-    <img class="hero-photo" src="assets/img/ying-guan-photo.jpg" alt="Portrait of Ying Guan">
-    <p class="identity-badge">
-      <span class="lang-en">Auckland, New Zealand · NZ Permanent Resident</span>
-      <span class="lang-zh">新西兰奥克兰 · 新西兰永久居民</span>
-    </p>
-    <p class="eyebrow">
-      <span class="lang-en">Teacher Education · Early Childhood · Bilingual Literacy</span>
-      <span class="lang-zh">教师教育 · 幼儿教育 · 双语读写</span>
-    </p>
-    <h1>Ying Guan</h1>
-    <p class="affiliation">
-      <span class="lang-en lang-block">Teacher Educator &amp; NZ-Registered ECE Teacher<br>
-      Full-time PhD Candidate in Education · University of Canterbury</span>
-      <span class="lang-zh lang-block">教师教育者 · 新西兰注册幼儿教师<br>
-      坎特伯雷大学教育学全日制博士在读</span>
-    </p>
-    <p class="tagline">
-      <span class="lang-en">I help student teachers connect course learning with practice through clear teaching,
-      practicum guidance and constructive feedback. My experience spans New Zealand, China and the United Kingdom.</span>
-      <span class="lang-zh">通过清晰的教学、实习指导与建设性反馈，帮助师范生将课程学习转化为教学实践。
-      我的教学经历横跨新西兰、中国与英国。</span>
-    </p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="experience/lecturer-ite.html"><span class="lang-en">Teaching &amp; Practicum Experience</span><span class="lang-zh">教学与实习指导经历</span></a>
-      <a class="btn btn-ghost" href="#cv"><span class="lang-en">View CV</span><span class="lang-zh">查看简历</span></a>
-    </div>
-  </div>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="zh" lang="zh-Hans">跳至正文</span></a>
+<header class="mast"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="en">Ying Guan</span><span class="zh" lang="zh-Hans">关莹</span></a>
+<nav aria-label="Primary"><a class="" href="index.html#research"><span class="en">Research</span><span class="zh" lang="zh-Hans">研究</span></a><a class="" href="index.html#teaching"><span class="en">Teaching</span><span class="zh" lang="zh-Hans">教学</span></a><a class="" href="reading/index.html"><span class="en">Reading room</span><span class="zh" lang="zh-Hans">阅读室</span></a><a class="" href="index.html#experience"><span class="en">Experience</span><span class="zh" lang="zh-Hans">经历</span></a><a class="" href="index.html#cv"><span class="en">CV</span><span class="zh" lang="zh-Hans">简历</span></a><button id="language" type="button" lang="zh-Hans" hidden>中文</button></nav>
+</div></header>
+<main id="main">
+<section class="wrap hero" id="home">
+<div id="about">
+<h1><span class="en">Ying Guan</span><span class="zh" lang="zh-Hans">关莹</span></h1>
+<p class="role"><span class="en">Lecturer | Teacher Educator | Doctoral Researcher</span><span class="zh" lang="zh-Hans">讲师 | 教师教育者 | 博士研究者</span></p>
+<p class="place"><span class="en">Auckland, Aotearoa New Zealand</span><span class="zh" lang="zh-Hans">新西兰 · 奥克兰</span></p>
+<ul class="profile-points">
+  <li><span class="en">Lecturer at New Zealand Tertiary College</span><span class="zh" lang="zh-Hans">新西兰高等教育学院（NZTC）讲师</span></li>
+  <li><span class="en">PhD Candidate in Education, University of Canterbury</span><span class="zh" lang="zh-Hans">坎特伯雷大学教育学博士在读</span></li>
+  <li><span class="en">New Zealand Registered Early Childhood Teacher</span><span class="zh" lang="zh-Hans">新西兰注册幼儿教师</span></li>
+  <li><span class="en">Over 20 years of teaching experience across New Zealand, China and the United Kingdom</span><span class="zh" lang="zh-Hans">二十多年教学经验，横跨新西兰、中国和英国</span></li>
+  <li><span class="en">Undergraduate and postgraduate teacher education</span><span class="zh" lang="zh-Hans">本科与研究生阶段的教师教育</span></li>
+  <li><span class="en">Practicum supervision, professional assessment and academic mentoring</span><span class="zh" lang="zh-Hans">实习指导、专业评估与学术辅导</span></li>
+  <li><span class="en">English–Mandarin bilingual educator</span><span class="zh" lang="zh-Hans">中英双语教育工作者</span></li>
+</ul>
+<h2 class="interests-title"><span class="en">Research Interests</span><span class="zh" lang="zh-Hans">研究兴趣</span></h2>
+<ul class="interests">
+  <li><span class="en">Bilingualism and biliteracy</span><span class="zh" lang="zh-Hans">双语与双语读写</span></li>
+  <li><span class="en">Family literacy</span><span class="zh" lang="zh-Hans">家庭读写</span></li>
+  <li><span class="en">Digital mediation</span><span class="zh" lang="zh-Hans">数字中介</span></li>
+  <li><span class="en">Early childhood education</span><span class="zh" lang="zh-Hans">幼儿教育</span></li>
+  <li><span class="en">Teacher education</span><span class="zh" lang="zh-Hans">教师教育</span></li>
+</ul>
+<div class="actions"><a class="button primary" href="reading/index.html"><span class="en">Explore the reading room</span><span class="zh" lang="zh-Hans">走进阅读室</span></a><a class="button" href="#experience"><span class="en">View experience</span><span class="zh" lang="zh-Hans">查看经历</span></a></div>
+</div>
+<figure><img src="assets/img/ying-guan-photo.jpg" alt="Ying Guan" width="365" height="429"></figure>
 </section>
 
-<section id="about" class="container section">
-  <h2><span class="num">01</span> <span class="lang-en">About</span><span class="lang-zh">关于我</span></h2>
-<p><span class="lang-en">I am a teacher educator and registered early childhood teacher based in Auckland, with more than 20 years of education experience across New Zealand, China and the United Kingdom. At New Zealand Tertiary College, I taught across five undergraduate and postgraduate Initial Teacher Education courses and undertook visiting lecturer responsibilities in ECE practicum settings.</span><span class="lang-zh">我是一名居住在奥克兰的教师教育者和注册幼儿教师，拥有二十余年跨新西兰、中国与英国的教育经验。在新西兰高等教育学院，我曾承担五门本科及研究生层级教师教育课程的教学，并在幼儿教育实习场景中履行 visiting lecturer 职责。</span></p><p><span class="lang-en">My work connects course expectations, academic literacy and professional practice. I support adult and multilingual learners through explanations, one-to-one guidance and criteria-based feedback. I currently work as an Assessment Marker for NZTC.</span><span class="lang-zh">我的工作将课程要求、学术读写与专业实践联系起来，通过清晰讲解、一对一指导和基于标准的反馈支持成人及多语言学习者。目前，我继续承担 NZTC 的课程评估批改工作。</span></p><p><span class="lang-en">Alongside this work, I am a full-time PhD candidate in Education at the University of Canterbury. I completed confirmation in August 2026 and presented at the University of Waikato in September. My research concerns bilingual literacy practices in Chinese–New Zealand family homes.</span><span class="lang-zh">与此同时，我在坎特伯雷大学攻读教育学全日制博士，已于 2026 年 8 月完成 confirmation，并于 9 月在怀卡托大学作会议演讲。我的研究关注华人—新西兰家庭中的双语读写实践。</span></p><p><span class="lang-en">I am interested in ECE and Initial Teacher Education roles, including lecturer, teaching fellow, visiting lecturer, practicum guidance and academic learner support.</span><span class="lang-zh">我的职业方向是幼儿教育与教师教育，包括讲师、teaching fellow、visiting lecturer、实习指导及学术学习支持等相关岗位。</span></p>
-<p class="hint"><span class="lang-en">Open to long-term work in New Zealand.</span><span class="lang-zh">愿意考虑新西兰境内的长期工作机会。</span></p>
+<section class="wrap panel" id="research">
+<div class="section-head"><h2 class="research-title"><span class="en">Research</span><span class="zh" lang="zh-Hans">研究</span></h2>
+<p class="question"><span class="en">What counts as bilingual literacy in family life?</span><span class="zh" lang="zh-Hans">家庭生活中，什么才算双语读写？</span></p>
+<p class="question-source"><a href="reading/waikato-presentation.html"><span class="en">The question I brought to my University of Waikato presentation, September 2026</span><span class="zh" lang="zh-Hans">我在怀卡托大学会议报告中提出的问题，2026 年 9 月</span></a></p>
+<p><span class="en">My doctoral research examines how parents and children describe their everyday bilingual literacy practices at home. Where digital tools and digital texts are part of these practices, I explore how families use them and what roles they play.</span><span class="zh" lang="zh-Hans">我的博士研究关注家长和儿童如何分别讲述家中的日常双语读写实践。当这些活动涉及数字工具和数字文本时，我也探究家庭成员如何使用它们，以及它们在其中发挥什么作用。</span></p></div>
+<div id="portfolio"><div class="cards"><article class="card" id="waikato-presentation"><p class="kicker"><span class="en">Conference · September 2026</span><span class="zh" lang="zh-Hans">会议报告 · 2026 年 9 月</span></p><h3><a class="" href="reading/waikato-presentation.html"><span class="en">Recognising bilingual literacy in family life</span><span class="zh" lang="zh-Hans">看见家庭生活中的双语读写</span></a></h3><p><span class="en">A literature-led discussion of what a family literacy perspective offers early childhood education.</span><span class="zh" lang="zh-Hans">从家庭读写研究出发，讨论幼儿教育可以看见什么。</span></p></article><article class="card" id="phd-confirmation"><p class="kicker"><span class="en">Doctoral research · August 2026</span><span class="zh" lang="zh-Hans">博士研究 · 2026 年 8 月</span></p><h3><a class="" href="reading/phd-confirmation.html"><span class="en">Completing my PhD confirmation</span><span class="zh" lang="zh-Hans">完成博士资格确认</span></a></h3><p><span class="en">My doctoral project on bilingual literacy practices in Chinese–New Zealand family homes.</span><span class="zh" lang="zh-Hans">我在博士资格确认时介绍的新西兰华人家庭双语读写研究。</span></p></article><article class="card"><p class="kicker"><span class="en">Master’s research paper · 2021</span><span class="zh" lang="zh-Hans">硕士研究论文 · 2021 年</span></p><h3><a class="" href="reading/masters-research.html"><span class="en">Understanding the educational aspirations of two preschool Chinese migrant parents in one ECE centre</span><span class="zh" lang="zh-Hans">理解一所幼教中心两位华人移民家长对学龄前子女的教育期望</span></a></h3><p><span class="en">A qualitative case study of home–centre relationships in early childhood education.</span><span class="zh" lang="zh-Hans">一项关于幼教家园关系的质性案例研究。</span></p></article></div>
+</div>
 </section>
 
-<section id="philosophy" class="container section">
-  <h2><span class="num">02</span> <span class="lang-en">Teaching Philosophy</span><span class="lang-zh">教学理念</span></h2>
+<section class="feature-band" id="blog"><div class="wrap featured">
+<div>
+<p class="kicker"><span class="en">From the reading room</span><span class="zh" lang="zh-Hans">阅读室选读</span></p>
+<h2><a class="" href="reading/family-literacy.html"><span class="en">What counts as literacy at home?</span><span class="zh" lang="zh-Hans">在家里，哪些事算读写？</span></a></h2>
+<p><span class="en">A grocery list, a voice message and a way to notice what children already do with language.</span><span class="zh" lang="zh-Hans">从购物清单和语音消息出发，看见孩子已经在用语言做什么。</span></p>
+<a class="text-link" href="reading/family-literacy.html"><span class="en">Read the guide →</span><span class="zh" lang="zh-Hans">阅读导读 →</span></a>
+</div>
+<div class="feature-aside">
+<p><span class="en">Who is involved?</span><span class="zh" lang="zh-Hans">谁参与了？</span></p>
+<p><span class="en">What are they trying to do?</span><span class="zh" lang="zh-Hans">他们想一起做什么？</span></p>
+<p><span class="en">Which languages or tools help?</span><span class="zh" lang="zh-Hans">哪些语言或工具帮上了忙？</span></p>
+</div>
+</div></section>
+
+<section class="teaching-band" id="teaching"><div class="wrap panel">
+<div class="section-head"><h2><span class="en">Teaching and field practice</span><span class="zh" lang="zh-Hans">课程教学与实习指导</span></h2><p><span class="en">My work at NZTC spans undergraduate and postgraduate early childhood education. I ask students to explain how their observations and reading inform decisions they make with children and families.</span><span class="zh" lang="zh-Hans">我在 NZTC 的教学经历涵盖本科和研究生阶段。我引导学生结合现场观察和文献，解释自己在与儿童和家庭互动时作出的教学决策。</span></p></div>
+<div class="cards">
+<article class="card"><p class="kicker"><span class="en">Postgraduate teaching</span><span class="zh" lang="zh-Hans">研究生教学</span></p><h3><a href="experience/lecturer-ite.html#ethics"><span class="en">Ethics in early childhood education</span><span class="zh" lang="zh-Hans">幼儿教育伦理</span></a></h3><p><span class="en">In tutorials and online discussions, students draw on readings to examine the responsibilities teachers have to children and whānau.</span><span class="zh" lang="zh-Hans">在辅导课和线上讨论中，学生结合文献，探讨教师对儿童和家庭负有哪些责任。</span></p></article>
+<article class="card"><p class="kicker"><span class="en">Initial teacher education</span><span class="zh" lang="zh-Hans">职前教师教育</span></p><h3><a href="experience/lecturer-ite.html#field-practice"><span class="en">Field practice and mentoring</span><span class="zh" lang="zh-Hans">教学实习与指导</span></a></h3><p><span class="en">I observe student teachers, discuss their decisions with them and their associate teachers, and document strengths and priorities for further practice.</span><span class="zh" lang="zh-Hans">我在现场观察师范生的教学，与师范生和园方指导教师讨论教学决策，在实习报告中记录优势和下一步的改进重点。</span></p></article>
+<article class="card"><p class="kicker"><span class="en">Coursework</span><span class="zh" lang="zh-Hans">课程作业</span></p><h3><a href="experience/assessment-marker.html"><span class="en">Assessment and feedback</span><span class="zh" lang="zh-Hans">学习评估与反馈</span></a></h3><p><span class="en">My feedback addresses how students use evidence, engage with literature and explain their professional judgements.</span><span class="zh" lang="zh-Hans">我在反馈中关注学生如何运用证据、回应文献，并说明专业判断的依据。</span></p></article>
+</div>
+<details><summary><span class="en">Teaching philosophy</span><span class="zh" lang="zh-Hans">教学理念</span></summary><section id="philosophy" class="container section">
+
+  <h2><span class="en">Teaching Philosophy</span><span class="zh" lang="zh-Hans">教学理念</span></h2>
+
+
 
   <p class="philosophy-motto">
-    <span class="lang-en lang-block">Every learner belongs.<br>Every voice matters.<br>Every step counts.</span>
-    <span class="lang-zh lang-block">每一个学习者都有归属。<br>每一种声音都被听见。<br>每一步成长都算数。</span>
+
+    <div class="en">Every learner belongs.<br>Every voice matters.<br>Every step counts.</div>
+
+    <div class="zh" lang="zh-Hans">每一个学习者都有归属。<br>每一种声音都被听见。<br>每一步成长都算数。</div>
+
   </p>
 
+
+
   <div class="portfolio-grid">
+
     <article class="p-card">
-      <span class="p-tag"><span class="lang-en">🌱 Belonging</span><span class="lang-zh">🌱 归属感</span></span>
-      <h3><span class="lang-en">Belonging</span><span class="lang-zh">归属感</span></h3>
-      <span class="lang-en lang-block"><p>Every learner brings a place, a language and a story. I build inclusive, Te Whāriki- and
+
+      <span class="p-tag"><span class="en">🌱 Belonging</span><span class="zh" lang="zh-Hans">🌱 归属感</span></span>
+
+      <h3><span class="en">Belonging</span><span class="zh" lang="zh-Hans">归属感</span></h3>
+
+      <div class="en"><p>Every learner brings a place, a language and a story. I build inclusive, <i lang="mi">Te Whāriki</i>- and
+
       Te Tiriti-informed environments where children, families and adult learners feel they belong
-      before they're asked to achieve.</p></span>
-      <span class="lang-zh lang-block"><p>每一位学习者都带着自己的成长背景、语言与故事而来。我致力于建立包容、体现 Te Whāriki
-      与 Te Tiriti 精神的学习环境，让儿童、家庭与成人学习者首先感受到归属，然后才被要求"达成"。</p></span>
+
+      before they're asked to achieve.</p></div>
+
+      <div class="zh" lang="zh-Hans"><p>每一位学习者都带着自己的成长背景、语言与故事而来。我致力于建立包容、体现 <i lang="mi">Te Whāriki</i>
+
+      与 Te Tiriti 精神的学习环境，让儿童、家庭与成人学习者首先感受到归属，然后才被要求"达成"。</p></div>
+
     </article>
 
+
+
     <article class="p-card">
-      <span class="p-tag"><span class="lang-en">🗣️ Voice</span><span class="lang-zh">🗣️ 声音</span></span>
-      <h3><span class="lang-en">Voice</span><span class="lang-zh">声音</span></h3>
-      <span class="lang-en lang-block"><p>Twenty years across New Zealand, China and the United Kingdom — and research into bilingual
+
+      <span class="p-tag"><span class="en">🗣️ Voice</span><span class="zh" lang="zh-Hans">🗣️ 声音</span></span>
+
+      <h3><span class="en">Voice</span><span class="zh" lang="zh-Hans">声音</span></h3>
+
+      <div class="en"><p>Twenty years across New Zealand, China and the United Kingdom — and research into bilingual
+
       family literacy — have shown me that multilingual learners teach us as much as we teach them.
-      I make space for every language and every voice.</p></span>
-      <span class="lang-zh lang-block"><p>二十年辗转新西兰、中国与英国的经历，以及对双语家庭读写的研究，让我深刻体会到：多语言学习者
-      教会我们的，并不比我们教给他们的少。我努力为每一种语言、每一种声音留出空间。</p></span>
+
+      I make space for every language and every voice.</p></div>
+
+      <div class="zh" lang="zh-Hans"><p>二十年辗转新西兰、中国与英国的经历，以及对双语家庭读写的研究，让我深刻体会到：多语言学习者
+
+      教会我们的，并不比我们教给他们的少。我努力为每一种语言、每一种声音留出空间。</p></div>
+
     </article>
 
+
+
     <article class="p-card">
-      <span class="p-tag"><span class="lang-en">📈 Growth</span><span class="lang-zh">📈 成长</span></span>
-      <h3><span class="lang-en">Growth</span><span class="lang-zh">成长</span></h3>
-      <span class="lang-en lang-block"><p>Feedback should move learners forward, not just judge them. I give clear, criteria-based,
+
+      <span class="p-tag"><span class="en">📈 Growth</span><span class="zh" lang="zh-Hans">📈 成长</span></span>
+
+      <h3><span class="en">Growth</span><span class="zh" lang="zh-Hans">成长</span></h3>
+
+      <div class="en"><p>Feedback should move learners forward, not just judge them. I give clear, criteria-based,
+
       constructive feedback — and hold my own practice to the same standard: reflective, evidence-informed,
-      always improving.</p></span>
-      <span class="lang-zh lang-block"><p>反馈应该推动学习者向前，而不只是评判他们。我提供清晰、基于评分标准、具建设性的反馈——也用
-      同样的标准要求自己：保持反思、以证据为依据、持续精进。</p></span>
+
+      always improving.</p></div>
+
+      <div class="zh" lang="zh-Hans"><p>反馈应该推动学习者向前，而不只是评判他们。我提供清晰、基于评分标准、具建设性的反馈——也用
+
+      同样的标准要求自己：保持反思、以证据为依据、持续精进。</p></div>
+
     </article>
+
   </div>
+
 </section>
 
-<section id="experience" class="container section">
-  <h2><span class="num">03</span> <span class="lang-en">Experience</span><span class="lang-zh">工作经历</span></h2>
 
-  <div class="timeline">
-    <div class="t-item">
-      <div class="t-meta">2026 – <span class="lang-en">Present</span><span class="lang-zh">至今</span></div>
-      <div class="t-body">
-        <h3><a href="experience/assessment-marker.html"><span class="lang-en">Assessment Marker — ECE and Education Courses</span><span class="lang-zh">课程评估批改教师 — 幼儿教育及教育类课程</span></a></h3>
-        <p class="p-meta"><span class="lang-en">New Zealand Tertiary College, Auckland</span><span class="lang-zh">新西兰高等教育学院，奥克兰</span></p>
-        <span class="lang-en lang-block"><p>Marking across seven ECE and education-related courses, applying assessment criteria and
-        course learning outcomes consistently, with constructive criteria-based feedback for learner
-        progression.</p></span>
-        <span class="lang-zh lang-block"><p>负责七门幼儿教育及教育相关课程的评估阅卷工作，严格依据评分标准与课程学习目标进行评判，
-        并提供具建设性的反馈以支持学习者进步。</p></span>
-        <a class="btn-details" href="experience/assessment-marker.html"><span class="lang-en">Press me for details &rarr;</span><span class="lang-zh">点击查看详情 &rarr;</span></a>
-      </div>
-    </div>
 
-    <div class="t-item">
-      <div class="t-meta">2025 – 2026</div>
-      <div class="t-body">
-        <h3><a href="experience/lecturer-ite.html"><span class="lang-en">Lecturer &amp; Visiting Lecturer — Initial Teacher Education</span><span class="lang-zh">讲师 &amp; 客座讲师 — 教师教育专业</span></a></h3>
-        <p class="p-meta"><span class="lang-en">New Zealand Tertiary College, Auckland</span><span class="lang-zh">新西兰高等教育学院，奥克兰</span></p>
-        <span class="lang-en lang-block"><p>Taught across five Initial Teacher Education courses (undergraduate and postgraduate),
-        supporting adult and distance learners through course delivery, assessment feedback,
-        one-to-one academic support, and practicum-related teaching practice guidance.</p></span>
-        <span class="lang-zh lang-block"><p>教授五门教师教育本科及研究生课程，通过课程讲授、评估反馈、一对一学术支持及教学实习
-        指导，为成人及远程学习者提供全面支持。</p></span>
-        <a class="btn-details" href="experience/lecturer-ite.html"><span class="lang-en">Press me for details &rarr;</span><span class="lang-zh">点击查看详情 &rarr;</span></a>
-      </div>
-    </div>
+</details>
+</div></section>
 
-    <div class="t-item">
-      <div class="t-meta">2022 – 2025</div>
-      <div class="t-body">
-        <h3><a href="experience/ece-teacher.html"><span class="lang-en">Registered Early Childhood Teacher</span><span class="lang-zh">注册幼儿教师</span></a></h3>
-        <p class="p-meta"><span class="lang-en">KinderCare Learning Centre, Christchurch</span><span class="lang-zh">KinderCare 幼儿学习中心，基督城</span></p>
-        <span class="lang-en lang-block"><p>Applied Te Whāriki-informed practice in a diverse ECE centre setting; built inclusive,
-        language-rich environments supporting children's oral language, early literacy, wellbeing and
-        belonging.</p></span>
-        <span class="lang-zh lang-block"><p>在多元文化的幼儿园环境中践行 Te Whāriki 课程理念；构建包容、语言丰富的学习环境，
-        支持儿童的口语发展、早期读写、身心健康与归属感。</p></span>
-        <a class="btn-details" href="experience/ece-teacher.html"><span class="lang-en">Press me for details &rarr;</span><span class="lang-zh">点击查看详情 &rarr;</span></a>
-      </div>
-    </div>
-
-    <div class="t-item">
-      <div class="t-meta">2012 – 2013</div>
-      <div class="t-body">
-        <h3><a href="experience/language-teacher.html"><span class="lang-en">Language Teacher &amp; Teacher Trainer</span><span class="lang-zh">语言教师 &amp; 教师培训师</span></a></h3>
-        <p class="p-meta"><span class="lang-en">Confucius Institute, London, United Kingdom</span><span class="lang-zh">孔子学院，英国伦敦</span></p>
-        <span class="lang-en lang-block"><p>Delivered language and literacy teaching in multicultural community education settings and
-        facilitated teacher development workshops.</p></span>
-        <span class="lang-zh lang-block"><p>在多元文化社区教育机构教授语言与读写课程，并主持教师专业发展工作坊。</p></span>
-        <a class="btn-details" href="experience/language-teacher.html"><span class="lang-en">Press me for details &rarr;</span><span class="lang-zh">点击查看详情 &rarr;</span></a>
-      </div>
-    </div>
-
-    <div class="t-item">
-      <div class="t-meta">2004 – 2020</div>
-      <div class="t-body">
-        <h3><a href="experience/esol-teacher.html"><span class="lang-en">English and Chinese Language Teacher / Literacy Lead</span><span class="lang-zh">英语与汉语教学 / 读写教学负责人</span></a></h3>
-        <p class="p-meta"><span class="lang-en">High School Attached to Harbin Normal University, China</span><span class="lang-zh">哈尔滨师范大学附属中学，中国</span></p>
-        <span class="lang-en lang-block"><p>Taught English, academic literacy and exam preparation to senior secondary learners;
-        designed teaching programmes and resources; mentored colleagues on curriculum development.</p></span>
-        <span class="lang-zh lang-block"><p>为高中学生教授英语、学术读写及考试备考课程；设计教学方案与教学资源；指导同事进行
-        课程开发。</p></span>
-        <a class="btn-details" href="experience/esol-teacher.html"><span class="lang-en">Press me for details &rarr;</span><span class="lang-zh">点击查看详情 &rarr;</span></a>
-      </div>
-    </div>
-  </div>
+<section class="wrap panel" id="experience">
+<div class="section-head"><h2><span class="en">Experience</span><span class="zh" lang="zh-Hans">职业经历</span></h2><p><span class="en">Teaching across Aotearoa New Zealand, China and the United Kingdom.</span><span class="zh" lang="zh-Hans">我的教学经历横跨新西兰、中国和英国。</span></p></div>
+<div class="cards"><article class="card"><p class="kicker"><span class="en">Auckland · 2025–present</span><span class="zh" lang="zh-Hans">奥克兰 · 2025 年至今</span></p>
+<h3><a href="experience/lecturer-ite.html"><span class="en">New Zealand Tertiary College</span><span class="zh" lang="zh-Hans">新西兰高等教育学院</span></a></h3>
+<p><span class="en">My current role as Lecturer combines postgraduate teaching, field practice supervision and assessment.</span><span class="zh" lang="zh-Hans">我现任讲师，承担研究生课程教学、实习指导与评估工作。</span></p>
+<a href="experience/assessment-marker.html"><span class="en">Assessment and feedback</span><span class="zh" lang="zh-Hans">课程评估与反馈</span></a></article><article class="card"><p class="kicker"><span class="en">Centre practice</span><span class="zh" lang="zh-Hans">幼教中心</span></p><h3><a class="" href="experience/ece-teacher.html"><span class="en">Early childhood teaching in New Zealand</span><span class="zh" lang="zh-Hans">新西兰幼教一线实践</span></a></h3><p><span class="en"><i lang="mi">Te Whāriki</i>-informed teaching with children, families and whānau.</span><span class="zh" lang="zh-Hans">以 <i lang="mi">Te Whāriki</i> 为指导，与儿童、家庭及 whānau 一起开展幼教实践。</span></p></article><article class="card"><p class="kicker"><span class="en">China</span><span class="zh" lang="zh-Hans">中国</span></p><h3><a class="" href="experience/esol-teacher.html"><span class="en">English teaching and literacy leadership</span><span class="zh" lang="zh-Hans">英语教学与读写教研</span></a></h3><p><span class="en">Secondary English teaching, curriculum work and professional learning.</span><span class="zh" lang="zh-Hans">中学英语教学、课程开发与教师教研。</span></p></article><article class="card"><p class="kicker"><span class="en">United Kingdom</span><span class="zh" lang="zh-Hans">英国</span></p><h3><a class="" href="experience/language-teacher.html"><span class="en">Mandarin teaching and teacher development</span><span class="zh" lang="zh-Hans">中文教学与教师发展</span></a></h3><p><span class="en">Language teaching and professional development in a multicultural setting.</span><span class="zh" lang="zh-Hans">在多元文化环境中开展语言教学和教师培训。</span></p></article></div>
 </section>
 
-<section id="portfolio" class="container section">
-  <h2><span class="num">04</span> <span class="lang-en">Portfolio</span><span class="lang-zh">作品集</span></h2>
+<section class="wrap cv-panel" id="cv"><div>
+<h2><span class="en">Professional CV</span><span class="zh" lang="zh-Hans">职业简历</span></h2>
+<p><span class="en">Teaching, qualifications and research experience.</span><span class="zh" lang="zh-Hans">汇总教学经历、学历及研究经历。</span></p>
+</div><a class="button primary" href="assets/cv/CV.pdf"><span class="en">View CV (PDF)</span><span class="zh" lang="zh-Hans">查看简历（PDF）</span></a></section>
 
-  <div class="portfolio-grid">
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">Teaching &amp; Practicum</span><span class="lang-zh">教学与实习指导</span></span>
-      <h3><span class="lang-en">Connecting Course Learning with ECE Practice</span><span class="lang-zh">连接课程学习与幼儿教育实践</span></h3>
-      <p><span class="lang-en">Course delivery, one-to-one academic guidance and observation of student teachers in ECE settings. My centre experience informs how I discuss practice with adult learners.</span><span class="lang-zh">通过课程教学、一对一学术指导和幼儿教育场景中的师范生观察，支持理论与实践衔接。幼儿园一线经验也帮助我与成人学习者讨论专业实践。</span></p>
-      <a class="hint" href="experience/lecturer-ite.html"><span class="lang-en">Teaching experience</span><span class="lang-zh">查看教学经历</span> &rarr;</a>
-    </article>
-
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">Assessment &amp; Feedback</span><span class="lang-zh">评估与反馈</span></span>
-      <h3><span class="lang-en">Clear Expectations, Useful Next Steps</span><span class="lang-zh">清晰要求与可落实的下一步</span></h3>
-      <p><span class="lang-en">Current assessment work across ECE and education courses, applying learning outcomes and criteria to learner evidence and providing written feedback on academic and professional understanding.</span><span class="lang-zh">目前承担幼儿教育及教育类课程评估，依据学习成果与评分标准审阅作业证据，并对学术表达与专业理解提供书面反馈。</span></p>
-      <a class="hint" href="experience/assessment-marker.html"><span class="lang-en">Assessment experience</span><span class="lang-zh">查看评估经历</span> &rarr;</a>
-    </article>
-
-    <article class="p-card" id="phd-confirmation">
-      <span class="p-tag"><span class="lang-en">Doctoral Milestone</span><span class="lang-zh">博士研究里程碑</span></span>
-      <h3><span class="lang-en">PhD Confirmation Completed</span><span class="lang-zh">完成博士 confirmation</span></h3>
-      <p class="p-meta"><time datetime="2026-08-18"><span class="lang-en">18 August 2026</span><span class="lang-zh">2026 年 8 月 18 日</span></time> · <span class="lang-en">University of Canterbury</span><span class="lang-zh">坎特伯雷大学</span></p>
-      <span class="lang-en lang-block"><p>I completed my PhD confirmation, presenting my proposed study, <em>Bilingual Literacy Practices in Chinese–New Zealand Family Homes</em>. The research explores how bilingual literacy takes shape in family life and, where relevant, how digital tools and texts are used within these practices.</p><p>The study brings together a sociocultural perspective, bilingualism and biliteracy, family literacy as social practice, and digital mediation. It centres on family members’ accounts of everyday literacy practices.</p></span>
-      <span class="lang-zh lang-block"><p>我完成了博士 confirmation，汇报了拟开展的研究《华人—新西兰家庭中的双语读写实践》。研究关注双语读写如何在家庭生活中展开，以及在相关情境中，数字工具与数字文本如何融入这些实践。</p><p>研究以社会文化视角为基础，结合双语与双语读写、作为社会实践的家庭读写，以及数字媒介等视角，重视家庭成员对日常读写实践的讲述。</p></span>
-    </article>
-
-    <article class="p-card" id="waikato-presentation">
-      <span class="p-tag"><span class="lang-en">Conference Presentation</span><span class="lang-zh">学术会议演讲</span></span>
-      <h3><span class="lang-en">Recognising Bilingual Literacy in Family Life: What Might a Family Literacy Perspective Offer ECE?</span><span class="lang-zh">看见家庭生活中的双语读写：家庭读写视角能为幼儿教育带来什么？</span></h3>
-      <p class="p-meta"><time datetime="2026-09-19"><span class="lang-en">19 September 2026</span><span class="lang-zh">2026 年 9 月 19 日</span></time> · <span class="lang-en">University of Waikato</span><span class="lang-zh">怀卡托大学</span><br>Early Childhood Futures: Sparking Joy in ECE</p>
-      <span class="lang-en lang-block"><p>I presented a literature-led exploration of bilingual literacy in family life. Moving beyond which language is used, the talk considered what family members do with languages and texts, with whom, and for what purposes, within everyday relationships and routines.</p><p>I connected these ideas with early childhood education, inviting attention to families’ existing literacy resources and to what particular digital tools and texts may make possible or difficult.</p></span>
-      <span class="lang-zh lang-block"><p>我在会议上作了以文献与概念讨论为基础的演讲。从“家庭使用哪种语言”进一步追问：家人如何在日常关系与生活惯例中，与谁一起、为了什么目的使用语言和文本。</p><p>演讲将这些思考与幼儿教育联系起来，关注家庭已有的读写资源，并讨论特定数字工具与文本可能提供的机会和带来的限制。</p></span>
-    </article>
-
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">Master’s Research</span><span class="lang-zh">硕士研究</span></span>
-      <h3><span class="lang-en">Understanding the Educational Aspirations of Two Preschool Chinese Migrant Parents in One ECE Centre</span><span class="lang-zh">关于两位学前华人移民家长教育期望的研究：以一所幼儿教育中心为例</span></h3>
-      <p class="p-meta"><span class="lang-en">Master of Teaching Early Childhood Education, Distinction — Toi Ohomai Institute of Technology, 2021</span><span class="lang-zh">幼儿教育硕士（优异）— Toi Ohomai 理工学院，2021年</span></p>
-      <span class="lang-en lang-block">
-        <p>
-          A qualitative case study exploring how two Chinese migrant parents in Tauranga understood their
-          preschoolers' learning, and the language, cultural and power-imbalance barriers shaping their
-          engagement with an ECE centre — with implications for culturally responsive home–centre partnership.
-        </p>
-      </span>
-      <span class="lang-zh lang-block">
-        <p>
-          一项质性案例研究，探讨陶朗加两位华人移民家长如何理解学龄前子女的学习，以及语言、文化与权力
-          不对等因素如何影响他们与幼儿园的互动——为建立具文化回应性的家园合作关系提供启示。
-        </p>
-      </span>
-
-    </article>
-  </div>
-</section>
-
-<section id="cv" class="container section">
-  <h2><span class="num">05</span> <span class="lang-en">CV</span><span class="lang-zh">简历</span></h2>
-
-  <div class="cv-block">
-    <h3><span class="lang-en">Professional Registration</span><span class="lang-zh">职业注册</span></h3>
-    <p><span class="lang-en">Current Full Practising Certificate, Teaching Council of Aotearoa New Zealand</span><span class="lang-zh">现行执业证书，新西兰教师注册委员会</span></p>
-  </div>
-
-  <div class="cv-block">
-    <h3><span class="lang-en">Education</span><span class="lang-zh">教育背景</span></h3>
-    <ul class="cv-list">
-      <li>
-        <span class="lang-en lang-block"><strong>Full-time PhD Candidate in Education</strong> — University of Canterbury, New Zealand (Ongoing)<br>
-        <span class="p-meta">PhD confirmation completed, 18 August 2026.<br>Research: Bilingual Literacy Practices in Chinese–New Zealand Family Homes.</span></span>
-        <span class="lang-zh lang-block"><strong>教育学全日制博士在读</strong> — 新西兰坎特伯雷大学（在读）<br>
-        <span class="p-meta">2026 年 8 月 18 日完成博士 confirmation。<br>研究主题：华人—新西兰家庭中的双语读写实践。</span></span>
-      </li>
-      <li>
-        <span class="lang-en lang-block"><strong>Master of Teaching Early Childhood Education, Distinction</strong> — Toi Ohomai Institute of Technology, New Zealand (2021)<br>
-        <span class="p-meta">Research: <em>Understanding the Educational Aspirations of Two Preschool Chinese Migrant Parents in One ECE Centre</em> — a qualitative case study on home–centre partnership with Chinese migrant families in Aotearoa New Zealand.</span></span>
-        <span class="lang-zh lang-block"><strong>幼儿教育硕士（优异）</strong> — 新西兰 Toi Ohomai 理工学院（2021年）<br>
-        <span class="p-meta">研究方向：<em>《关于两位学前华人移民家长教育期望的研究：以一所幼儿教育中心为例》</em>——一项关于新西兰华人移民家庭家园合作关系的质性案例研究。</span></span>
-      </li>
-      <li><span class="lang-en"><strong>Bachelor of English Education</strong> — Harbin Normal University, China (2004)</span><span class="lang-zh"><strong>英语教育学士学位</strong> — 哈尔滨师范大学，中国（2004年）</span></li>
-    </ul>
-  </div>
-
-  <div class="cv-block">
-    <h3><span class="lang-en">Core Capabilities</span><span class="lang-zh">核心能力</span></h3>
-    <ul class="cv-list cv-list-grid">
-      <li><span class="lang-en">Online and flexible tertiary teaching</span><span class="lang-zh">线上及弹性高等教育教学</span></li>
-      <li><span class="lang-en">Initial Teacher Education course delivery</span><span class="lang-zh">教师教育课程讲授</span></li>
-      <li><span class="lang-en">ECE centre-based practice evaluation</span><span class="lang-zh">幼儿园一线实践评估</span></li>
-      <li><span class="lang-en">Observation of interactions with children and Associate Teachers</span><span class="lang-zh">对儿童及指导教师互动的观察评估</span></li>
-      <li><span class="lang-en">Te Whāriki-informed early childhood practice</span><span class="lang-zh">基于 Te Whāriki 课程理念的幼儿教育实践</span></li>
-      <li><span class="lang-en">Te Tiriti-informed and culturally responsive teaching</span><span class="lang-zh">基于 Te Tiriti 精神的文化回应性教学</span></li>
-      <li><span class="lang-en">Academic guidance for adult and distance learners</span><span class="lang-zh">成人及远程学习者学术指导</span></li>
-      <li><span class="lang-en">Assessment marking and criteria-based judgement</span><span class="lang-zh">评估阅卷与标准化评判</span></li>
-      <li><span class="lang-en">Supporting multilingual and diverse adult learners</span><span class="lang-zh">支持多语言、多元背景成人学习者</span></li>
-      <li><span class="lang-en">Research-informed teaching and reflective practice</span><span class="lang-zh">基于研究的教学与反思性实践</span></li>
-      <li><span class="lang-en">Digital platforms: Moodle, Zoom, Teams, Microsoft 365</span><span class="lang-zh">数字平台：Moodle、Zoom、Teams、Microsoft 365</span></li>
-      <li><span class="lang-en">English–Mandarin cross-cultural communication</span><span class="lang-zh">英语—普通话跨文化沟通</span></li>
-    </ul>
-  </div>
-
-  <a class="btn btn-primary" href="assets/cv/CV.pdf" target="_blank" rel="noopener"><span class="lang-en">Download Professional CV (PDF)</span><span class="lang-zh">下载职业简历（PDF）</span></a>
-</section>
-
-<section id="hobbies" class="container section">
-  <h2><span class="num">06</span> <span class="lang-en">Hobbies &amp; Interests</span><span class="lang-zh">爱好</span></h2>
-
-  <div class="portfolio-grid">
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">Yoga</span><span class="lang-zh">瑜伽</span></span>
-      <h3><span class="lang-en">Yoga</span><span class="lang-zh">瑜伽</span></h3>
-      <span class="lang-en lang-block"><p>A regular part of my week, supporting physical wellbeing and balance alongside a busy teaching and research schedule.</p></span>
-      <span class="lang-zh lang-block"><p>瑜伽是我每周生活的固定部分，在繁忙的教学与科研之余，帮助我保持身心健康与平衡。</p></span>
-    </article>
-
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">Meditation</span><span class="lang-zh">冥想</span></span>
-      <h3><span class="lang-en">Meditation</span><span class="lang-zh">冥想</span></h3>
-      <span class="lang-en lang-block"><p>Mindfulness is part of how I make time for reflection alongside teaching and doctoral work.</p></span>
-      <span class="lang-zh lang-block"><p>正念练习帮助我在教学与博士研究之外，留出安静思考的时间。</p></span>
-    </article>
-
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">Travel</span><span class="lang-zh">旅行</span></span>
-      <h3><span class="lang-en">Travel</span><span class="lang-zh">旅行</span></h3>
-      <span class="lang-en lang-block"><p>Travel across Asia and Europe has been a longstanding personal interest. Explore a selection of places and photographs.</p></span>
-      <span class="lang-zh lang-block"><p>旅行是我长期的个人兴趣，足迹涉及亚洲与欧洲。这里记录部分到访地点与照片。</p></span>
-      <a class="btn-details" href="hobbies/travel.html"><span class="lang-en">Press me for details &rarr;</span><span class="lang-zh">点击查看详情 &rarr;</span></a>
-    </article>
-
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">Food</span><span class="lang-zh">美食</span></span>
-      <h3><span class="lang-en">Food</span><span class="lang-zh">美食</span></h3>
-      <span class="lang-en lang-block"><p>I enjoy cooking and exploring New Zealand's food scene — videos and photos of this are also shared on my Xiaohongshu.</p></span>
-      <span class="lang-zh lang-block"><p>我喜欢烹饪，也乐于探索新西兰的美食——相关视频和照片也分享在我的小红书上。</p></span>
-      <a class="btn-details" href="https://www.xiaohongshu.com/user/profile/59abd49750c4b42442dbe05d" target="_blank" rel="noopener"><span class="lang-en">View on Xiaohongshu &rarr;</span><span class="lang-zh">前往小红书查看 &rarr;</span></a>
-    </article>
-  </div>
-</section>
-
-<section id="community" class="container section">
-  <h2><span class="num">07</span> <span class="lang-en">Community &amp; Public Writing</span><span class="lang-zh">社区与分享</span></h2>
-
-  <div class="portfolio-grid">
-    <article class="p-card">
-      <span class="p-tag">Xiaohongshu (小红书)</span>
-      <h3><span class="lang-en">Sharing Life in Aotearoa New Zealand</span><span class="lang-zh">分享我在新西兰的生活</span></h3>
-      <span class="lang-en lang-block">
-        <p>
-          I create content on Xiaohongshu (小红书) for the Chinese community, sharing everyday life and
-          education in New Zealand — including family life, teaching experience, high school to
-          university transition, New Zealand food &amp; scenery, and primary school &amp; home learning.
-        </p>
-      </span>
-      <span class="lang-zh lang-block">
-        <p>
-          我在小红书上为华人社区创作内容，分享在新西兰的日常生活与教育点滴——包括家庭生活、教学经历、高中衔接大学、新西兰美食与风景，以及小学与家庭学习。
-        </p>
-      </span>
-      <a class="btn-details" href="https://www.xiaohongshu.com/user/profile/59abd49750c4b42442dbe05d" target="_blank" rel="noopener"><span class="lang-en">Visit my Xiaohongshu &rarr;</span><span class="lang-zh">前往我的小红书 &rarr;</span></a>
-    </article>
-  </div>
-</section>
-
-<section id="blog" class="container section">
-  <h2><span class="num">08</span> <span class="lang-en">Updates</span><span class="lang-zh">学术动态</span></h2>
-
-  <span class="lang-en lang-block">
-    <p>
-      Research milestones, conference presentations and reflections from my teaching practice, spanning
-      Initial Teacher Education, ECE centre practice, and bilingual family learning.
-    </p>
-  </span>
-  <span class="lang-zh lang-block">
-    <p>
-      记录博士研究进展、学术会议演讲与教学实践反思——涵盖教师教育、幼儿园一线教学，以及双语家庭学习。
-    </p>
-  </span>
-
-  <div class="portfolio-grid">
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">September 2026 · Conference</span><span class="lang-zh">2026 年 9 月 · 学术交流</span></span>
-      <h3><span class="lang-en">Sharing a Family Literacy Perspective at Waikato</span><span class="lang-zh">在怀卡托大学分享家庭读写视角</span></h3>
-      <p><span class="lang-en">On 19 September, I presented at Early Childhood Futures: Sparking Joy in ECE, exploring how educators might recognise bilingual literacy within families’ everyday lives.</span><span class="lang-zh">9 月 19 日，我在 Early Childhood Futures: Sparking Joy in ECE 会议上演讲，探讨教育工作者如何看见家庭日常生活中的双语读写实践。</span></p>
-      <a class="hint" href="#waikato-presentation"><span class="lang-en">Explore the presentation &rarr;</span><span class="lang-zh">了解演讲内容 &rarr;</span></a>
-    </article>
-    <article class="p-card">
-      <span class="p-tag"><span class="lang-en">August 2026 · PhD Journey</span><span class="lang-zh">2026 年 8 月 · 博士历程</span></span>
-      <h3><span class="lang-en">Completing My PhD Confirmation</span><span class="lang-zh">完成博士 confirmation，迈向下一阶段</span></h3>
-      <p><span class="lang-en">On 18 August, I completed my PhD confirmation at the University of Canterbury, presenting my research on bilingual literacy practices in Chinese–New Zealand family homes.</span><span class="lang-zh">8 月 18 日，我在坎特伯雷大学完成博士 confirmation，汇报了关于华人—新西兰家庭双语读写实践的研究。</span></p>
-      <a class="hint" href="#phd-confirmation"><span class="lang-en">Explore the research &rarr;</span><span class="lang-zh">了解博士研究 &rarr;</span></a>
-    </article>
-  </div>
-
-  <a class="btn-details" href="https://www.linkedin.com/in/ying-guan-0b12401ab/" target="_blank" rel="noopener"><span class="lang-en">Follow more on LinkedIn &rarr;</span><span class="lang-zh">前往领英查看更多 &rarr;</span></a>
-</section>
-
-</main>
-<footer id="contact" class="container section">
-  <h2><span class="num">09</span> <span class="lang-en">Contact</span><span class="lang-zh">联系方式</span></h2>
-  <p><span class="lang-en">For ECE teacher education, practicum, teaching fellow or academic-support opportunities, please contact me by email.</span><span class="lang-zh">欢迎就幼儿教师教育、实习指导、teaching fellow 或学术支持岗位通过邮件联系我。</span></p>
-  <p><span class="lang-en">Email:</span><span class="lang-zh">邮箱：</span> <a href="mailto:guanyinglsy@gmail.com">guanyinglsy@gmail.com</a></p>
-  <p><span class="lang-en">LinkedIn:</span><span class="lang-zh">领英：</span> <a href="https://www.linkedin.com/in/ying-guan-0b12401ab/" target="_blank" rel="noopener">linkedin.com/in/ying-guan-0b12401ab</a></p>
-  <p class="footer-note">&copy; <span id="year"></span> Ying Guan 关莹. <span class="lang-en">Built with GitHub Pages.</span><span class="lang-zh">使用 GitHub Pages 搭建。</span></p>
-</footer>
-
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  const navToggle = document.getElementById('navToggle');
-  const siteNav = document.getElementById('siteNav');
-  navToggle.addEventListener('click', () => {
-    const isOpen = siteNav.classList.toggle('is-open');
-    navToggle.setAttribute('aria-expanded', String(isOpen));
-  });
-  siteNav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      siteNav.classList.remove('is-open');
-      navToggle.setAttribute('aria-expanded', 'false');
-    });
-  });
-
-  const navLinks = document.querySelectorAll('nav a');
-  const sections = Array.from(navLinks).map(link => document.querySelector(link.getAttribute('href')));
-  const setActive = () => {
-    let current = sections[0];
-    for (const s of sections) {
-      if (s && s.getBoundingClientRect().top <= 120) current = s;
-    }
-    navLinks.forEach(link => {
-      link.classList.toggle('active', link.getAttribute('href') === '#' + current.id);
-    });
-  };
-  document.addEventListener('scroll', setActive, { passive: true });
-  setActive();
-
-  const langToggle = document.getElementById('langToggle');
-  const setLang = (zh) => {
-    document.body.classList.toggle('zh-mode', zh);
-    document.documentElement.lang = zh ? 'zh-CN' : 'en';
-    langToggle.textContent = zh ? 'EN' : '中文';
-    localStorage.setItem('lang', zh ? 'zh' : 'en');
-  };
-  langToggle.addEventListener('click', () => {
-    setLang(!document.body.classList.contains('zh-mode'));
-  });
-  setLang(localStorage.getItem('lang') === 'zh');
-</script>
-
-</body>
-</html>
+<section class="wrap panel contact" id="contact">
+<h2><span class="en">Contact</span><span class="zh" lang="zh-Hans">联系</span></h2>
+<p><span class="en">Open to long-term work in New Zealand. I welcome conversations about early childhood teacher education and research collaboration.</span><span class="zh" lang="zh-Hans">愿意在新西兰长期工作，欢迎交流幼儿教师教育与研究合作。</span></p>
+<div class="actions"><a href="mailto:guanyinglsy@gmail.com">guanyinglsy@gmail.com</a><a class="" href="https://www.linkedin.com/in/ying-guan-0b12401ab/"><span class="en">LinkedIn</span><span class="zh" lang="zh-Hans">领英</span></a></div>
+<aside class="actions additional"><span id="community"><a class="" href="https://www.xiaohongshu.com/user/profile/59abd49750c4b42442dbe05d"><span class="en">Public writing on Xiaohongshu</span><span class="zh" lang="zh-Hans">小红书上的公开分享</span></a></span></aside>
+</section></main>
+<footer class="site-footer"><div class="wrap bar"><span><span class="en">Ying Guan · Auckland, Aotearoa New Zealand</span><span class="zh" lang="zh-Hans">关莹 · 新西兰奥克兰</span></span><a class="" href="index.html#contact"><span class="en">Contact</span><span class="zh" lang="zh-Hans">联系</span></a></div></footer>
+</body></html>
