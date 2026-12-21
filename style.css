@@ -196,3 +196,13 @@ main p, main li { font-size: .98rem; }
 @media (max-width: 820px) { .side p.side-name { font-size: 1.4rem; } .side .connect { font-size: 1rem; } }
 .lead-band h1, .lead-band h2, .lead-band h3, .lead-band .question, .feature-band h2, .feature-band h3 { color: #fffcf3; border-bottom: 0; }
 .lead-band .lead-title { color: #f1cca7; }
+.topic-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.2rem; }
+.topic-nav .topic { font-size: .9rem; border: 1px solid var(--rule); border-radius: 999px; padding: .25rem .85rem; color: var(--text); }
+.topic-nav .topic.on { background: var(--forest); border-color: var(--forest); color: #fff; }
+.posts .kicker { margin: 0 0 .2rem; }
+/* CV page, list layout 2026-12-21 */
+.cv ul { list-style: disc; padding-left: 1.4rem; margin: .4rem 0 1rem; }
+.cv ul ul { list-style: circle; margin: .2rem 0 .5rem; }
+.cv li { margin: .25rem 0; line-height: 1.6; }
+.cv-job { margin-bottom: 1.4rem; }
+.cv-job p { margin: 0 0 .3rem; line-height: 1.6; }
