@@ -206,3 +206,8 @@ main p, main li { font-size: .98rem; }
 .cv li { margin: .25rem 0; line-height: 1.6; }
 .cv-job { margin-bottom: 1.4rem; }
 .cv-job p { margin: 0 0 .3rem; line-height: 1.6; }
+
+.cert-links{display:inline-block;font-size:.85em;margin-left:.35em;white-space:normal}
+.cert-links a{color:var(--accent)}
+.card.has-banner{padding-top:0;overflow:hidden}.card.has-banner>svg{display:block;width:calc(100% + 42px);height:auto;margin:0 -21px 16px;border-bottom:1px solid var(--rule)}
+.cert-note{font-size:.9rem;color:var(--muted,#555);margin-top:.6rem}
