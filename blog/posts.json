@@ -21,11 +21,12 @@
     "date_zh": "2026 年 12 月 21 日",
     "section": "support",
     "topic": "phd-y1",
-    "title_en": "The comment I write most often: how to build a paragraph",
-    "title_zh": "我批作业时写得最多的一条评语：段落怎么写",
+    "title_en": "From novice to advanced: the paragraph comment I write most often",
+    "title_zh": "从菜鸟到进阶：我批作业时写得最多的一条评语",
     "summary_en": "For new doctoral students: put your point on top, never leave out the \"so what\", and appraise your sources critically.",
     "summary_zh": "写给博士新生：观点放在最上面，别漏掉「所以呢」，并对文献做批判性评价。",
-    "url": "../reading/how-to-build-a-paragraph.html"
+    "url": "../reading/how-to-build-a-paragraph.html",
+    "image": "../assets/img/paragraph/card.jpg"
   },
   {
     "id": "family-literacy",
