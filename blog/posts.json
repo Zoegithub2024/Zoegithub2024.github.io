@@ -50,7 +50,8 @@
     "title_zh": "完成博士资格确认",
     "summary_en": "My doctoral project on bilingual literacy practices in Chinese–New Zealand family homes.",
     "summary_zh": "我在博士资格确认时介绍的新西兰华人家庭双语读写研究。",
-    "url": "../reading/phd-confirmation.html"
+    "url": "../reading/phd-confirmation.html",
+    "image": "../assets/img/phd-confirmation/card.jpg"
   },
   {
     "id": "masters-research",
