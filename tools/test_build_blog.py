@@ -79,5 +79,23 @@ class FeatureOverride(unittest.TestCase):
         self.assertEqual([p["id"] for p in bb.featured(posts)], ["s", "r"])
 
 
+class AlsoSections(unittest.TestCase):
+    P = {"id": "a", "date": "2026-12-21", "section": "support", "topic": "phd-y1",
+         "also": [{"section": "teaching", "topic": "assessment"}],
+         "title_en": "T", "title_zh": "T", "summary_en": "S", "summary_zh": "S",
+         "date_en": "d", "date_zh": "d", "url": "../x.html"}
+
+    def test_also_section_adds_attribute_and_buttons(self):
+        out = bb.build([self.P])
+        self.assertIn('data-also="teaching:assessment"', out)
+        self.assertIn('data-section="teaching" aria-pressed', out)
+        self.assertIn('data-section="teaching" data-topic="assessment"', out)
+
+    def test_unknown_also_topic_rejected(self):
+        bad = dict(self.P, also=[{"section": "teaching", "topic": "nope"}])
+        with self.assertRaises(ValueError):
+            bb.build([bad])
+
+
 if __name__ == "__main__":
     unittest.main()

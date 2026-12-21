@@ -72,6 +72,10 @@ def validate(posts):
             topic_label(p["section"], p["topic"])
         elif SECTIONS[p["section"]][2]:
             raise ValueError(f"post {p['id']}: section '{p['section']}' needs a topic")
+        for a in p.get("also", []):
+            if a["section"] not in SECTIONS:
+                raise ValueError(f"post {p['id']}: unknown also-section '{a['section']}'")
+            topic_label(a["section"], a["topic"])
 
 
 def sort_posts(posts):
@@ -118,8 +122,10 @@ def summary(p):
 def build(posts):
     validate(posts)
     ordered = sort_posts(posts)
-    used = {p["section"] for p in posts}
-    used_topics = {(p["section"], p.get("topic")) for p in posts}
+    places = [(p["section"], p.get("topic")) for p in posts] + \
+        [(a["section"], a["topic"]) for p in posts for a in p.get("also", [])]
+    used = {s for s, _ in places}
+    used_topics = set(places)
     out = [START]
 
     feat = featured(posts)
@@ -152,6 +158,8 @@ def build(posts):
     out.append('<ol class="posts">')
     for p in ordered:
         topic_attr = f' data-topic="{p["topic"]}"' if p.get("topic") else ""
+        if p.get("also"):
+            topic_attr += ' data-also="' + " ".join(f'{a["section"]}:{a["topic"]}' for a in p["also"]) + '"'
         out.append(
             f'<li data-section="{p["section"]}"{topic_attr}>'
             f'<a class="thumb" href="{escape(p["url"])}" tabindex="-1" aria-hidden="true">'
