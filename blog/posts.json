@@ -15,6 +15,19 @@
     "image": "../assets/img/why-phd/card.jpg"
   },
   {
+    "id": "how-to-build-a-paragraph",
+    "date": "2026-12-21",
+    "date_en": "21 December 2026",
+    "date_zh": "2026 年 12 月 21 日",
+    "section": "support",
+    "topic": "phd-y1",
+    "title_en": "The comment I write most often: how to build a paragraph",
+    "title_zh": "我批作业时写得最多的一条评语：段落怎么写",
+    "summary_en": "For new doctoral students: put your point on top, never leave out the \"so what\", and appraise your sources critically.",
+    "summary_zh": "写给博士新生：观点放在最上面，别漏掉「所以呢」，并对文献做批判性评价。",
+    "url": "../reading/how-to-build-a-paragraph.html"
+  },
+  {
     "id": "family-literacy",
     "date": "2026-12",
     "date_en": "December 2026",
