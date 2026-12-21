@@ -1,5 +1,20 @@
 [
   {
+    "id": "how-i-prepared-for-my-confirmation",
+    "date": "2026-12-21",
+    "date_en": "21 December 2026",
+    "date_zh": "2026 年 12 月 21 日",
+    "section": "research",
+    "topic": null,
+    "feature": true,
+    "title_en": "From report to seminar: how I prepared for my PhD confirmation",
+    "title_zh": "从报告到答辩：我是怎样准备资格确认答辩的",
+    "summary_en": "For new doctoral students: three steps, a lot of practice, and what I learned crossing a hard hurdle.",
+    "summary_zh": "写给博士新生：三个步骤、反复练习，以及跨过一道难关的体会。",
+    "url": "../reading/how-i-prepared-for-my-confirmation.html",
+    "image": "../assets/img/confirmation/card.jpg"
+  },
+  {
     "id": "how-i-prepared-my-research-proposal",
     "date": "2026-12-21",
     "date_en": "21 December 2026",
