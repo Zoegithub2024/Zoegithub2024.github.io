@@ -1,5 +1,20 @@
 [
   {
+    "id": "how-i-prepared-my-research-proposal",
+    "date": "2026-12-21",
+    "date_en": "21 December 2026",
+    "date_zh": "2026 年 12 月 21 日",
+    "section": "research",
+    "topic": null,
+    "feature": true,
+    "title_en": "Building a tree house in a literature forest: how I prepared my Research Proposal",
+    "title_zh": "在文献森林里搭一座树屋：我是怎样准备 Research Proposal 的",
+    "summary_en": "For new doctoral students: how my proposal came together chapter by chapter, and what I would do differently.",
+    "summary_zh": "写给博士新生：我的开题报告怎样一章一章写出来，如果重来我会怎么做。",
+    "url": "../reading/how-i-prepared-my-research-proposal.html",
+    "image": "../assets/img/proposal/card.jpg"
+  },
+  {
     "id": "why-i-started-a-phd",
     "date": "2026-12-21",
     "date_en": "21 December 2026",
@@ -21,7 +36,12 @@
     "date_zh": "2026 年 12 月 21 日",
     "section": "support",
     "topic": "phd-y1",
-    "also": [{"section": "teaching", "topic": "assessment"}],
+    "also": [
+      {
+        "section": "teaching",
+        "topic": "assessment"
+      }
+    ],
     "title_en": "From novice to advanced: the paragraph comment I write most often",
     "title_zh": "从菜鸟到进阶：我批作业时写得最多的一条评语",
     "summary_en": "For new doctoral students: put your point on top, never leave out the \"so what\", and appraise your sources critically.",
