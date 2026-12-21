@@ -1,0 +1,68 @@
+[
+  {
+    "id": "family-literacy",
+    "date": "2026-12",
+    "date_en": "December 2026",
+    "date_zh": "2026 年 12 月",
+    "section": "teaching",
+    "topic": "culture",
+    "title_en": "What counts as literacy at home?",
+    "title_zh": "在家里，哪些事算读写？",
+    "summary_en": "A grocery list, a voice message and a way to notice what children already do with language.",
+    "summary_zh": "从购物清单和语音消息出发，看见孩子已经在用语言做什么。",
+    "url": "../reading/family-literacy.html"
+  },
+  {
+    "id": "one-reading-note",
+    "date": "2026-12",
+    "date_en": "December 2026",
+    "date_zh": "2026 年 12 月",
+    "section": "support",
+    "topic": "reading",
+    "title_en": "From one reading to one usable note",
+    "title_zh": "读完一篇文章，怎样留下一条能用的笔记？",
+    "summary_en": "A three-question note for bringing a source back into your own writing.",
+    "summary_zh": "用三个问题，留下一条写作时还能用得上的阅读笔记。",
+    "url": "../reading/one-reading-note.html"
+  },
+  {
+    "id": "waikato-presentation",
+    "date": "2026-09-19",
+    "date_en": "19 September 2026",
+    "date_zh": "2026 年 9 月 19 日",
+    "section": "research",
+    "topic": null,
+    "title_en": "Recognising bilingual literacy in family life",
+    "title_zh": "看见家庭生活中的双语读写",
+    "summary_en": "My presentation at the University of Waikato on what a family literacy perspective offers early childhood education.",
+    "summary_zh": "我在怀卡托大学的会议报告：从家庭读写研究出发，幼儿教育可以看见什么。",
+    "url": "../reading/waikato-presentation.html",
+    "image": "../assets/img/waikato-2026/badge.jpg"
+  },
+  {
+    "id": "phd-confirmation",
+    "date": "2026-08-18",
+    "date_en": "18 August 2026",
+    "date_zh": "2026 年 8 月 18 日",
+    "section": "research",
+    "topic": null,
+    "title_en": "Completing my PhD confirmation",
+    "title_zh": "完成博士资格确认",
+    "summary_en": "My doctoral project on bilingual literacy practices in Chinese–New Zealand family homes.",
+    "summary_zh": "我在博士资格确认时介绍的新西兰华人家庭双语读写研究。",
+    "url": "../reading/phd-confirmation.html"
+  },
+  {
+    "id": "masters-research",
+    "date": "2021",
+    "date_en": "2021",
+    "date_zh": "2021 年",
+    "section": "research",
+    "topic": null,
+    "title_en": "Understanding the educational aspirations of two preschool Chinese migrant parents in one ECE centre",
+    "title_zh": "理解一所幼教中心两位华人移民家长对学龄前子女的教育期望",
+    "summary_en": "A qualitative case study of home–centre relationships in early childhood education.",
+    "summary_zh": "一项关于幼教家园关系的质性案例研究。",
+    "url": "../reading/masters-research.html"
+  }
+]
