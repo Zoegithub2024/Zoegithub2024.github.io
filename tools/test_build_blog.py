@@ -72,5 +72,12 @@ class BuildTests(unittest.TestCase):
         self.assertNotIn("<b>", out)
 
 
+class FeatureOverride(unittest.TestCase):
+    def test_feature_flag_lets_support_post_into_latest(self):
+        posts = [{"id": "s", "date": "2026-12-21", "section": "support", "topic": "phd-start", "feature": True},
+                 {"id": "r", "date": "2026-01", "section": "research", "topic": None}]
+        self.assertEqual([p["id"] for p in bb.featured(posts)], ["s", "r"])
+
+
 if __name__ == "__main__":
     unittest.main()

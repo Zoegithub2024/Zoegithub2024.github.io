@@ -40,6 +40,11 @@ SECTIONS = {
         ("referencing", "Referencing", "引用与 APA"),
         ("reflective", "Reflective writing", "反思写作"),
         ("ai", "AI and academic integrity", "AI 与学术诚信"),
+        ("phd-start", "Thinking about a PhD", "要不要读博"),
+        ("phd-apply", "Applying for a PhD", "读博申请"),
+        ("phd-y1", "PhD year 1: proposal and confirmation", "博一：开题与资格确认"),
+        ("phd-y2", "PhD year 2: ethics and data", "博二：伦理与数据"),
+        ("phd-y3", "PhD year 3: thesis writing", "博三：论文写作"),
     ]),
     "research": ("Research updates", "研究动态", []),
 }
@@ -74,7 +79,7 @@ def sort_posts(posts):
 
 
 def featured(posts):
-    return [p for p in sort_posts(posts) if p["section"] not in FEATURE_EXCLUDE][:FEATURE_COUNT]
+    return [p for p in sort_posts(posts) if p.get("feature") or p["section"] not in FEATURE_EXCLUDE][:FEATURE_COUNT]
 
 
 def image_of(p):
