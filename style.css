@@ -211,3 +211,5 @@ main p, main li { font-size: .98rem; }
 .cert-links a{color:var(--accent)}
 .card.has-banner{padding-top:0;overflow:hidden}.card.has-banner>svg{display:block;width:calc(100% + 42px);height:auto;margin:0 -21px 16px;border-bottom:1px solid var(--rule)}
 .cert-note{font-size:.9rem;color:var(--muted,#555);margin-top:.6rem}
+.award-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;align-items:start;margin:0 0 1.2rem}.award-gallery figure{margin:0}.award-gallery img{width:100%;height:auto;border-radius:6px;display:block}.award-gallery figcaption{font-size:.85rem;line-height:1.45;margin-top:.4rem;color:var(--muted,#555)}.award-gallery .wide{grid-column:1/-1}
+.award-gallery figure:not(.wide) img{aspect-ratio:3/4;object-fit:cover;object-position:50% 25%}
