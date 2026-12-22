@@ -48,8 +48,6 @@ SECTIONS = {
     ]),
     "research": ("Research updates", "研究动态", []),
 }
-FEATURE_EXCLUDE = {"support"}
-FEATURE_COUNT = 3
 
 
 def bi(en, zh, tag="span"):
@@ -81,9 +79,6 @@ def validate(posts):
 def sort_posts(posts):
     return sorted(posts, key=lambda p: p["date"], reverse=True)
 
-
-def featured(posts):
-    return [p for p in sort_posts(posts) if p.get("feature") or p["section"] not in FEATURE_EXCLUDE][:FEATURE_COUNT]
 
 
 def image_of(p):
@@ -127,18 +122,6 @@ def build(posts):
     used = {s for s, _ in places}
     used_topics = set(places)
     out = [START]
-
-    feat = featured(posts)
-    if feat:
-        out.append('<section class="blog-latest" aria-labelledby="latest-h">')
-        out.append(f'<h2 id="latest-h">{bi("Latest", "最新文章")}</h2>')
-        out.append('<ol class="feature-cards">')
-        for p in feat:
-            out.append(
-                f'<li><a class="cover" href="{escape(p["url"])}" tabindex="-1" aria-hidden="true">'
-                f'<img src="{escape(image_of(p))}" alt="" loading="lazy" width="640" height="360"></a>'
-                f'{kicker(p)}{title_link(p, "h3")}{summary(p)}{time_el(p)}</li>')
-        out.append('</ol></section>')
 
     out.append('<section class="blog-browse" aria-labelledby="browse-h">')
     out.append(f'<h2 id="browse-h">{bi("Browse by section", "按栏目浏览")}</h2>')

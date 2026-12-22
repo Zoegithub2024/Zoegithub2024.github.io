@@ -34,9 +34,13 @@ class BuildTests(unittest.TestCase):
         self.assertIn('data-topic="culture"', out)
         self.assertNotIn('data-topic="practicum"', out)
 
-    def test_featured_excludes_support_and_limits_three(self):
-        feat = bb.featured(SAMPLE)
-        self.assertEqual([p["id"] for p in feat], ["a", "c", "d"])
+    def test_browse_is_first_and_only_list(self):
+        out = bb.build(SAMPLE)
+        self.assertNotIn('blog-latest', out)
+        self.assertNotIn('feature-cards', out)
+        self.assertLess(out.index('class="topic-nav sections"'), out.index('class="posts"'))
+        self.assertEqual(out.count('<li data-section='), len(SAMPLE))
+        self.assertLess(out.index('../reading/b.html'), out.index('../reading/a.html'))
 
     def test_sorted_newest_first(self):
         self.assertEqual([p["id"] for p in bb.sort_posts(SAMPLE)], ["b", "a", "c", "d", "e"])
@@ -71,12 +75,6 @@ class BuildTests(unittest.TestCase):
         self.assertIn("A &amp; &lt;b&gt; &quot;q&quot;", out)
         self.assertNotIn("<b>", out)
 
-
-class FeatureOverride(unittest.TestCase):
-    def test_feature_flag_lets_support_post_into_latest(self):
-        posts = [{"id": "s", "date": "2026-12-21", "section": "support", "topic": "phd-start", "feature": True},
-                 {"id": "r", "date": "2026-01", "section": "research", "topic": None}]
-        self.assertEqual([p["id"] for p in bb.featured(posts)], ["s", "r"])
 
 
 class AlsoSections(unittest.TestCase):
