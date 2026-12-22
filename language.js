@@ -48,9 +48,13 @@ const moved = {
   experience: 'experience/index.html', cv: 'cv/index.html',
   contact: 'contact/index.html', blog: 'blog/index.html'
 };
-const section = location.hash.slice(1);
-if (document.body.dataset.page === 'home' && Object.hasOwn(moved, section)) {
-  const next = new URL(moved[section], location.href);
-  if (root.lang !== 'en') next.searchParams.set('lang', 'zh');
-  location.replace(next);
+function redirectLegacySection() {
+  const section = location.hash.slice(1);
+  if (document.body.dataset.page === 'home' && Object.hasOwn(moved, section)) {
+    const next = new URL(moved[section], location.href);
+    if (root.lang !== 'en') next.searchParams.set('lang', 'zh');
+    location.replace(next);
+  }
 }
+redirectLegacySection();
+window.addEventListener('hashchange', redirectLegacySection);
