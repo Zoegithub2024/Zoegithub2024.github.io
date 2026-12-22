@@ -285,3 +285,15 @@ main .prose p,main .prose li,main .section-head p{max-width:none}
 /* Sidebar role: one line per item. */
 .side-role .role-line { display: block; font-weight: 400; line-height: 1.7; }
 .side-role .role-main { font-weight: 650; }
+
+
+/* Compact blog entry, without moving the section filters below the posts. */
+main .reading.index-intro.blog-intro { padding-bottom: .35rem; }
+.blog-intro + .blog-browse { margin-top: .9rem; }
+.practice-section .practice-example { margin-bottom: 1.2rem; }
+.practice-section .practice-example:first-of-type { border-top: 0; padding-top: 0; }
+.practice-example .more { margin-top: .5rem; }
+.card.has-banner > img.role-banner { display:block; width:calc(100% + 42px); max-width:none; aspect-ratio:16/9; object-fit:cover; height:auto; margin:0 -21px 16px; border-bottom:1px solid var(--rule); }
+
+/* Website identity, distinct from the approved academic focus heading. */
+.profile-intro .portfolio-name { color:var(--forest); font-size:.9rem; font-weight:600; letter-spacing:.025em; margin:0 0 .65rem; line-height:1.4; }
