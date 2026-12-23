@@ -21,7 +21,7 @@ SECTIONS = {
         ("practicum", "Practicum and mentoring", "实习指导"),
         ("assessment", "Assessment and feedback", "评估与反馈"),
     ]),
-    "practice": ("Digitally mediated bilingual family practice", "数字媒介下的家庭双语实践", []),
+    "practice": ("Digitally mediated bilingual family practice", "数字陪伴的家庭双语时光", []),
     "kitchen": ("Theory at the Kitchen Table", "餐桌边的理论", [
         ("two-languages", "Growing up with two languages", "两种语言一起长"),
         ("everyday", "Literacy in everyday life", "生活里的读写"),
