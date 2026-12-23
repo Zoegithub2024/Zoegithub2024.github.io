@@ -1,9 +1,5 @@
-// Copy-link button on blog posts. Email and LinkedIn are plain links and need no script.
-const copyButton = document.querySelector('.share-copy');
-const copyStatus = document.querySelector('.share-status');
-let copyTimer;
-
-async function copyText(text) {
+// Copy-link buttons and the site share menu. Email and LinkedIn are plain links and need no script.
+async function copyText(text, button) {
   try {
     await navigator.clipboard.writeText(text);
     return true;
@@ -17,19 +13,37 @@ async function copyText(text) {
     let done = false;
     try { done = document.execCommand('copy'); } catch { /* fall through */ }
     box.remove();
-    copyButton.focus();
+    button.focus();
     return done;
   }
 }
 
-copyButton.hidden = false;
-copyButton.addEventListener('click', async () => {
-  const chinese = document.documentElement.lang !== 'en';
-  const url = chinese ? copyButton.dataset.urlZh : copyButton.dataset.urlEn;
-  const done = await copyText(url);
-  clearTimeout(copyTimer);
-  copyStatus.lang = chinese ? 'zh-Hans' : 'en';
-  // If the browser blocks copying, show the address so it can be copied by hand.
-  copyStatus.textContent = done ? (chinese ? '已复制' : 'Copied') : url;
-  if (done) copyTimer = setTimeout(() => { copyStatus.textContent = ''; }, 3000);
-});
+for (const button of document.querySelectorAll('.share-copy')) {
+  const status = button.parentElement.querySelector('.share-status');
+  let timer;
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    const chinese = document.documentElement.lang !== 'en';
+    const url = chinese ? button.dataset.urlZh : button.dataset.urlEn;
+    const done = await copyText(url, button);
+    clearTimeout(timer);
+    status.lang = chinese ? 'zh-Hans' : 'en';
+    // If the browser blocks copying, show the address so it can be copied by hand.
+    status.textContent = done ? (chinese ? '已复制' : 'Copied') : url;
+    if (done) timer = setTimeout(() => { status.textContent = ''; }, 3000);
+  });
+}
+
+// Close the site share menu with Escape or a click elsewhere.
+const siteShare = document.querySelector('.site-share');
+if (siteShare) {
+  document.addEventListener('click', (event) => {
+    if (!siteShare.contains(event.target)) siteShare.open = false;
+  });
+  siteShare.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && siteShare.open) {
+      siteShare.open = false;
+      siteShare.querySelector('summary').focus();
+    }
+  });
+}
